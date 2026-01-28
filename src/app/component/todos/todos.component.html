@@ -1,0 +1,37 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <ul class="list-group">
+                <h3>
+                    ALL TODOS
+                </h3>
+                <li *ngFor="let todo of todosArr" class="list-group-item">
+                    {{todo.title}}
+                    <strong>{{todo.completed}}</strong>
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <h3>
+                COMPLETD TODO
+            </h3>
+            <ul class="list-group">
+                <li *ngFor="let todos of completedArr" class="list-group-item">
+                    {{todos.title}}
+                    <strong>{{todos.completed}}</strong>
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <h3>
+                INCOMPLETD TODOS
+            </h3>
+            <ul class="list-group">
+                <li *ngFor="let todos of incompleteArr" class="list-group-item">
+                    {{todos.title}}
+                    <strong>{{todos.completed}}</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>

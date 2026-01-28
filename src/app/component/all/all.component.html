@@ -1,0 +1,81 @@
+<div class="container mt-3">
+    <div class="row">
+        <div class="col-md-6 offset-3">
+            <div class="card">
+                <div class="card-body">
+                    <form #userForm="ngForm" (ngSubmit)="onAdd()">
+                        <div class="form-group">
+                            <label for="type">Type</label>
+                            <input ngModel name="user" required #user="ngModel" type="text" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <button class="btn btn-sm btn-block btn-success">Enter</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-3">
+    <div class="row">
+        <div class="col-md-4">
+            <app-one></app-one>
+        </div>
+        <div class="col-md-4">
+            <app-two></app-two>
+        </div>
+        <div class="col-md-4">
+            <app-three></app-three>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mt-3">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <div *ngFor="let eve of evenArr">
+                        <h6>
+                            {{eve}}
+                        </h6>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <div *ngFor="let odd of oddArr">
+                        <h6>
+                            {{odd}}
+                        </h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div *ngFor="let three of threeArr" class="card">
+                <div class="card-body">
+                    <h6>
+                        {{three}}
+                    </h6>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div *ngFor="let five of fiveArr" class="card">
+                <div class="card-body">
+                    <h6>
+                        {{five}}
+                    </h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
